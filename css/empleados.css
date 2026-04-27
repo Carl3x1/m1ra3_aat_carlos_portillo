@@ -1,0 +1,98 @@
+.main-grid {
+    margin-bottom: 2rem;
+}
+
+.employee-form label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 0.3rem;
+    color: #666;
+}
+
+.employee-form .form-control {
+    border: 1px solid #000;
+    border-radius: 0;
+    padding: 0.6rem;
+    font-size: 0.9rem;
+}
+
+.employee-form .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: none;
+}
+
+.btn-custom {
+    background-color: #4194f4; 
+    border: 1px solid #000;
+    border-radius: 4px;
+    color: white;
+    font-weight: 500;
+    padding: 0.6rem 1.5rem;
+    transition: var(--transition);
+    box-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+}
+
+.btn-custom:hover {
+    background-color: #357abd;
+    color: white;
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0px rgba(0,0,0,0.3);
+}
+
+.table-custom {
+    border: 1px solid #000;
+    margin-top: 1rem;
+}
+
+.table-custom thead th {
+    background-color: #92c84a !important; 
+    color: white;
+    border: 1px solid #000;
+    text-align: center;
+    font-weight: 600;
+    padding: 0.75rem;
+}
+
+.table-custom tbody td {
+    border: 1px solid #ddd;
+    text-align: center;
+    padding: 0.6rem;
+    color: #666;
+    font-style: italic;
+}
+
+.table-custom tbody tr:nth-child(even) {
+    background-color: #f1f8e9; 
+}
+
+.table-custom tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.anniversary-card {
+    text-align: center;
+    border: 1px solid #000;
+    padding: 0.5rem;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 250px; 
+    aspect-ratio: 1 / 1;
+    margin: 0 auto; 
+}
+
+.anniversary-card img {
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+    .btn-custom {
+        width: 100%;
+    }
+}

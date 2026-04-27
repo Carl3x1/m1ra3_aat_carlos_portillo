@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intecap - Sueldo Líquido</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/sueldo_liquido.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo-placeholder">
+                <img src="images/logo-intecap.png" alt="Logo Intecap">
+            </div>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/intecapoficial" target="_blank" class="social-icon fb">
+                    <img src="images/logo face.jpg" alt="Facebook">
+                </a>
+                <a href="https://x.com/intecapoficial" target="_blank" class="social-icon x-logo">
+                    <img src="images/x logo.webp" alt="X">
+                </a>
+                <a href="https://www.instagram.com/intecapoficial/" target="_blank" class="social-icon ig">
+                    <img src="images/insta logo.jpg" alt="Instagram">
+                </a>
+                <a href="https://www.youtube.com/@intecapoficial" target="_blank" class="social-icon yt">
+                    <img src="images/youtube logo.png" alt="Youtube">
+                </a>
+                <a href="https://www.linkedin.com/company/intecap/" target="_blank" class="social-icon in">
+                    <img src="images/in logo.jpg" alt="Linkedin">
+                </a>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="empleados.html">Empleados</a></li>
+                <li><a href="sueldo_liquido.html">Sueldo líquido</a></li>
+                <li><a href="indemnizacion.html">Indemnización</a></li>
+            </ul>
+        </nav>
+
+        <main class="calculator-grid">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="app-card h-100">
+                        <h2 class="section-title">Ingresos</h2>
+                        <div class="calculator-form">
+                            <div class="form-group mb-3">
+                                <label for="salario">Salario</label>
+                                <input type="number" id="salario" class="form-control" placeholder="0.00">
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="bonificacion">Bonificación</label>
+                                <input type="number" id="bonificacion" class="form-control" placeholder="0.00">
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="comisiones">Comisiones</label>
+                                <input type="number" id="comisiones" class="form-control" placeholder="0.00">
+                            </div>
+                            <div class="mt-4">
+                                <label>Total ganado</label>
+                                <div id="total-ganado" class="result-box">0.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="app-card h-100">
+                        <h2 class="section-title">Egresos</h2>
+                        <div class="calculator-form">
+                            <div class="form-group mb-3">
+                                <label for="ahorro">Ahorro</label>
+                                <input type="number" id="ahorro" class="form-control" placeholder="0.00">
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="igss">IGSS (4.83%)</label>
+                                <input type="text" id="igss" class="form-control" readonly value="0.00">
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="prestamos">Préstamos / otros descuentos</label>
+                                <input type="number" id="prestamos" class="form-control" placeholder="0.00">
+                            </div>
+                            <div class="mt-4">
+                                <label>Total descuentos</label>
+                                <div id="total-descuentos" class="result-box">0.00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <div class="sidebar-logo-container">
+                        <img src="images/53 años.png" alt="53 años Intecap" class="img-fluid anniversary-logo-calc">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-lg-10">
+                    <button type="button" id="btn-calcular" class="btn btn-primary w-100 btn-calculate">
+                        Obtener sueldo líquido
+                    </button>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-lg-10 d-flex justify-content-center">
+                    <div class="final-result-container text-center">
+                        <div id="sueldo-liquido" class="result-box final">0.00</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="js/sueldo_liquido.js"></script>
+</body>
+</html>
